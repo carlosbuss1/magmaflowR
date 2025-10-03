@@ -1,10 +1,5 @@
 # magmaflowR
 
-I'll help you create comprehensive documentation and set up the GitHub repository.
-Step 1: Create README.md for GitHub
-Create ~/Desktop/magmaflowR/README.md:
-markdown# magmaflowR
-
 R package for seamless integration between R/Bioconductor differential expression analysis and MagmaFlow volcano plot visualization.
 
 ## Overview
