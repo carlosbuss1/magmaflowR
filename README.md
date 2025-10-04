@@ -1,9 +1,4 @@
 
-<p align="center">
-  <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="600"/>
-</p>
-
-<h1 align="center">magmaflowR</h1>
 
 <p align="center">
   <strong>Seamless R Integration for MagmaFlow Volcano Plot Visualization</strong>
@@ -20,7 +15,12 @@
     <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17011629-blue.svg?style=flat-square" alt="DOI">
   </a>
 </p>
+---
+<p align="center">
+  <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="800"/>
+</p>
 
+<h1 align="center">magmaflowR</h1>
 ---
 
 ## 📋 Table of Contents
