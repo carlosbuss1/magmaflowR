@@ -15,28 +15,31 @@
     <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17011629-blue.svg?style=flat-square" alt="DOI">
   </a>
 </p>
+
 <p align="center">
-  <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="1000"/>
+  <img src="magmaflowR.jpg" alt="magmaflowR visualization" width="800"/>
 </p>
 
+---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
 - [Installation](#installation)
 - [Quick Start](#quick-start)
-- [Detailed Usage](#detailed-usage)
+- [Usage Examples](#usage-examples)
 - [Platform Configuration](#platform-configuration)
 - [Troubleshooting](#troubleshooting)
 - [API Reference](#api-reference)
 - [Citation](#citation)
 - [Contributing](#contributing)
 - [License](#license)
+- [Author](#author)
 
 ---
 
-## 🔬 Overview
+## Overview
 
 `magmaflowR` bridges the gap between R-based differential expression analysis and interactive volcano plot visualization. With a single function call, export your DESeq2, edgeR, limma, or Seurat results and launch MagmaFlow for rich, interactive exploration of your data.
 
@@ -50,7 +53,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
@@ -65,46 +68,20 @@
 
 ---
 
-## 📦 Installation
-Installation from GitHub in RStudio
-Step 1: Install the remotes package (if you don't have it)
-In the RStudio console, type:
-rinstall.packages("remotes")
-Press Enter and wait for it to finish.
-Step 2: Install magmaflowR from GitHub
-rremotes::install_github("carlosbuss1/magmaflowR")
-Press Enter. You'll see installation messages scrolling by.
-Step 3: Load the package
-rlibrary(magmaflowR)
+## Installation
 
 ### Prerequisites
 
-#### 1. Java Runtime Environment (JRE)
+Before installing `magmaflowR`, ensure you have:
 
-MagmaFlow requires Java 8 or higher.
+1. **R version 4.0 or higher**
+2. **Java Runtime Environment (JRE 8+)** - Required to run MagmaFlow
+3. **MagmaFlow Application** - Download from [MagmaFlow Releases](https://github.com/carlosbuss1/MagmaFlow/releases)
 
-**Check if Java is installed:**
+### Install from GitHub
+
+#### Step 1: Install the `remotes` package
+
+Open RStudio console and run:
 ```r
-library(magmaflowR)
-check_java()
-### Examples How to integrate MagmaflowR in DEA outputs:
-# Load packages
-library(DESeq2)
-library(magmaflowR)
-
-# Create example dataset (1000 genes, 6 samples)
-dds <- makeExampleDESeqDataSet(n = 1000, m = 6)
-
-# Set up experimental design
-dds$condition <- factor(rep(c("control", "treated"), each = 3))
-design(dds) <- ~ condition
-
-# Run DESeq2
-dds <- DESeq(dds)
-res <- results(dds)
-
-# Check results
-head(res)
-
-# Visualize in MagmaFlow
-mag_landragem(res)
+install.packages("remotes")
