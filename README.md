@@ -83,6 +83,7 @@ Before installing `magmaflowR`, ensure you have:
 **Step 1: Install remotes package**
 ```r
 install.packages("remotes")
+```
 
 **Step 2: Install magmaflowR**
 ```r
