@@ -94,6 +94,9 @@ rlibrary(magmaflowR)
 
 **Step 4: Verify Java**
 rcheck_java()
+
+---
+
 If Java is not installed:
 
 Windows/Linux: https://www.oracle.com/java/technologies/downloads/
@@ -101,13 +104,15 @@ macOS: brew install openjdk
 
 **Step 5: Configure MagmaFlow path**
 r# Windows
-set_magmaflow_path("C:/Program Files/MagmaFlow/MagmaFlow.jar")
+set_magmaflow_path("C:/Program Files/MagmaFlow/MagmaFlow.exe")
 
 # macOS
 set_magmaflow_path("/Applications/MagmaFlow.app")
 
 # Linux
 set_magmaflow_path("/usr/local/bin/MagmaFlow.jar")
+
+---
 
 **Quick Start**
 rlibrary(magmaflowR)
@@ -191,6 +196,8 @@ rset_magmaflow_path("/Applications/MagmaFlow.app")
 Linux
 rset_magmaflow_path("/usr/local/bin/MagmaFlow.jar")
 
+---
+
 **Troubleshooting**
 Java Not Found
 rcheck_java()
@@ -224,6 +231,8 @@ check_java()
 rcheck_java()
 Verify Java installation.
 
+---
+
 **Citation**
 bibtex@software{buss2025magmaflow,
   author = {Buss, Carlos E.},
@@ -235,8 +244,12 @@ bibtex@software{buss2025magmaflow,
 **Contributing**
 Issues and pull requests welcome at https://github.com/carlosbuss1/magmaflowR
 
+---
+
 **License
 GPL-3
+
+---
 
 **Author
 Carlos E. Buss, PhD
@@ -247,6 +260,8 @@ Brussels, Belgium
 Email: carlos.eduardo.buss@ulb.be
 Web: www.stmlaboratory.com
 GitHub: @carlosbuss1
+
+---
 
 **Links
 
