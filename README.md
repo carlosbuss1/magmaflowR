@@ -15,7 +15,6 @@
     <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17011629-blue.svg?style=flat-square" alt="DOI">
   </a>
 </p>
----
 <p align="center">
   <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="1000"/>
 </p>
