@@ -1,0 +1,9 @@
+Package: magmaflowR
+Type: Package
+Title: R Interface to MagmaFlow
+Version: 0.1.0
+Author: Carlos Buss
+Maintainer: Carlos Buss <carlos.eduardo.buss@ulb.be>
+Description: Interface to launch MagmaFlow volcano plots from R
+License: GPL-3
+Encoding: UTF-8

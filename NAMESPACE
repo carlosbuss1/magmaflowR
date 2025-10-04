@@ -1,0 +1,5 @@
+export(set_magmaflow_path)
+export(get_magmaflow_path)
+export(check_java)
+export(mag_landragem)
+export(export_and_visualize)
