@@ -1,4 +1,4 @@
-
+<h1 align="center">magmaflowR</h1>
 
 <p align="center">
   <strong>Seamless R Integration for MagmaFlow Volcano Plot Visualization</strong>
@@ -17,11 +17,9 @@
 </p>
 ---
 <p align="center">
-  <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="800"/>
+  <img src="magmaflowR.jpg" alt="magmaflowR Logo" width="1000"/>
 </p>
 
-<h1 align="center">magmaflowR</h1>
----
 
 ## 📋 Table of Contents
 
